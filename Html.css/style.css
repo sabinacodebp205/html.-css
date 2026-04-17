@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+}
+
+/* əsas container varsa (səndə yoxdursa əlavə et) */
+.container {
+    width: 420px;
+    background: white;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* başlıq hissəsi */
+.carttitle {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+/* başlıq hissəsi */
+.maindiv {
+    margin: 65%; margin-top: 10%;
+    border: 1px solid #e4e6eb;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.cart-part p {
+    font-size: 14px;
+    color: #606770;
+    margin-bottom: 15px;
+}
+
+/* NAME hissəsi */
+.namepart p {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.namepart form {
+    display: flex;
+    gap: 10px;
+}
+
+.namepart input {
+    width: 50%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccd0d5;
+}
+
+/* BIRTHDAY */
+.birtdaypart p {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.birtdaypart form {
+    display: flex;
+    gap: 10px;
+}
+
+.birtdaypart input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccd0d5;
+}
+
+/* GENDER */
+.genderpart p {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.genderpart input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccd0d5;
+}
+
+/* MOBILE */
+.mobilpart p {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.mobilname input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccd0d5;
+}
+
+/* PARAGRAPHLAR */
+.paragraf,
+.paragraf1 {
+    font-size: 12px;
+    color: #606770;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+.paragraf a,
+.paragraf1 a {
+    color: #1877f2;
+    text-decoration: none;
+}
+
+/* PASSWORD */
+.passwordpart p {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.passwordpart input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccd0d5;
+}
+
+/* BUTTONS */
+.buttompart {
+    margin-top: 20px;
+}
+
+/* submit button */
+.sumbitpart button {
+    width: 100%;
+    background-color: #1877f2;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sumbitpart button:hover {
+    background-color: #166fe5;
+}
+
+/* already account button */
+.otherpart button {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #e4e6eb;
+    color: #050505;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.otherpart button:hover {
+    background-color: #d8dadf;
+}
